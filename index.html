@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,6 +21,7 @@ main {
   border-radius: 16px;
 }
 h1 { color: #315d46; }
+h2 { font-size: 17px; margin-top: 28px; }
 p { line-height: 1.6; }
 a {
   display: block;
@@ -32,17 +34,42 @@ a {
   font-weight: bold;
 }
 a:hover { background: #d8e5d9; }
+.small {
+  font-size: 14px;
+  font-weight: normal;
+  margin-top: 6px;
+}
 </style>
 </head>
+
 <body>
 <main>
-<h1>Urban Rats in Helsinki</h1>
-<p>Welcome! Here you can find the research article,
-data and code behind this study.</p>
 
-<a href="https://doi.org/10.1007/s11252-026-02194-y">Research article (to be published)</a>
-<a href="https://zenodo.org/records/23821106">Data & model</a>
-<a href="https://github.com/pentikain/helsinkirats">R code for modeling and graphs</a>
+<h1>Urban Rats in Helsinki</h1>
+
+<p>Welcome! Here you can find the research article, data and code behind this study.</p>
+
+<h2>Research article</h2>
+<p><em>ARTIKKELIN VIRALLINEN NIMI TÄHÄN</em></p>
+<p><em>Urban Ecosystems</em></p>
+
+<a href="https://doi.org/10.1007/s11252-026-02194-y">
+Research article – DOI
+</a>
+
+<a href="https://zenodo.org/records/23821106">
+Research data & model – Zenodo
+<div class="small">
+Processed dataset, data dictionary and fitted Bayesian model objects
+</div>
+</a>
+
+<a href="https://github.com/pentikain/helsinkirats">
+Analysis code – GitHub
+<div class="small">
+R code for statistical modelling and figures
+</div>
+</a>
 
 </main>
 </body>
