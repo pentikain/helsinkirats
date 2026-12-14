@@ -22,20 +22,25 @@ main {
   width: 100%;
   max-width: 440px;
   background: white;
-  padding: clamp(20px, 5vh, 40px) 22px;
+  padding: clamp(18px, 4.5vh, 36px) 22px;
   border-radius: 16px;
 }
 h1 {
-  margin: 0 0 6px;
+  margin: 0 0 clamp(8px, 2vh, 14px);
   font-size: clamp(22px, 4.5vh, 28px);
   color: #315d46;
 }
 p { margin: 0; line-height: 1.5; }
-.welcome { margin-bottom: clamp(14px, 3vh, 24px); }
+.hello {
+  font-size: clamp(18px, 3.5vh, 22px);
+  font-weight: bold;
+  color: #315d46;
+}
+.welcome { margin-bottom: clamp(12px, 3vh, 22px); }
 .btn {
   display: block;
   margin: 10px 0;
-  padding: clamp(12px, 2.5vh, 16px);
+  padding: clamp(10px, 2.3vh, 16px);
   background: #e8efe8;
   color: #315d46;
   text-decoration: none;
@@ -50,7 +55,7 @@ p { margin: 0; line-height: 1.5; }
   font-weight: normal;
 }
 .contact {
-  margin-top: clamp(14px, 3vh, 24px);
+  margin-top: clamp(12px, 3vh, 22px);
   font-size: 14px;
 }
 .contact a { color: #315d46; }
@@ -60,8 +65,9 @@ p { margin: 0; line-height: 1.5; }
 <body>
 <main>
 
-<h1>🐀 Urban Rats in Helsinki</h1>
-<p class="welcome">Welcome! The paper, data and code behind the poster.</p>
+<h1>Urban Rats in Helsinki</h1>
+<p class="hello">Welcome! 🐀</p>
+<p class="welcome">Here you can find the paper, data and code behind the poster.</p>
 
 <a class="btn" href="https://doi.org/10.1007/s11252-026-02194-y">
   Article
